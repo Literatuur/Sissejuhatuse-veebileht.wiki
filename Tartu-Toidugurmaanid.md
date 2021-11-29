@@ -1,6 +1,8 @@
 ## Tiim: 
 Krettel Kristin Säde - disain, restoranide otsimine ja kategooriate/ripmenüü koostamine.
+
 Kevin-Martin Kukk - restoranide valiku wrapperite koostamine, veebilehe üleslaadimine.
+
 Angelika Glaser - JavaScriptiga suvalise toidukoha genereerimine, GitiWiki kirjutamine.
 
 ## Mida veebileht tutvustab või mis on selle lehe eesmärk?
